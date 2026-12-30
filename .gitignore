@@ -1,0 +1,10 @@
+node_modules
+/.next/
+/out/
+.DS_Store
+*.pem
+.env*.local
+.playwright-cli/
+data/enquiries.json
+tsconfig.tsbuildinfo
+next-env.d.ts

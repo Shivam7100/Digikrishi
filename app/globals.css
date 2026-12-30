@@ -1,0 +1,60 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+@theme inline {
+  --font-heading: var(--font-sora), system-ui, sans-serif;
+  --font-sans: var(--font-jakarta), system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains), monospace;
+  --color-forest: #092d25;
+  --color-forest-deep: #061f1a;
+  --color-charcoal: #101817;
+  --color-lime-electric: #c6f36b;
+  --color-mint: #8ee3b5;
+  --color-ivory: #f5f7ef;
+  --color-muted-grey: #a5b3ac;
+}
+
+@layer base {
+  html {
+    background-color: #092d25;
+    color: #f5f7ef;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: #092d25;
+    color: #f5f7ef;
+    font-family: var(--font-jakarta), system-ui, sans-serif;
+    letter-spacing: 0.005em;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-sora), system-ui, sans-serif;
+    text-wrap: balance;
+  }
+}
+
+.glass-panel {
+  background-color: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.11);
+}
+
+.hairline-divider {
+  border-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Smooth focus-visible outline for accessibility */
+:focus-visible {
+  outline: 2px solid #c6f36b;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
